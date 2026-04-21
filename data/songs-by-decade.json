@@ -1,0 +1,806 @@
+{
+  "1970s": [
+    {
+      "artist": "Northern Lights",
+      "title": "Velvet Alarm Chord",
+      "year": 1978,
+      "tag": "Soul"
+    },
+    {
+      "artist": "Slow Bloom",
+      "title": "Soft Circuit Bloom",
+      "year": 1975,
+      "tag": "Funk"
+    },
+    {
+      "artist": "Paper Moons",
+      "title": "High Water Summer",
+      "year": 1972,
+      "tag": "Disco"
+    },
+    {
+      "artist": "Ghost Census",
+      "title": "Open Window Fever",
+      "year": 1979,
+      "tag": "Pop"
+    },
+    {
+      "artist": "Golden Haze",
+      "title": "Basement Bloom Circuit",
+      "year": 1976,
+      "tag": "Punk"
+    },
+    {
+      "artist": "Early Fiction",
+      "title": "Chrome Hymnal Echo",
+      "year": 1973,
+      "tag": "Reggae"
+    },
+    {
+      "artist": "Crystal Choir",
+      "title": "Hard Rain Line",
+      "year": 1970,
+      "tag": "Soft rock"
+    },
+    {
+      "artist": "Narrow Sea",
+      "title": "Cold Summer Sea",
+      "year": 1977,
+      "tag": "Glam"
+    },
+    {
+      "artist": "Wild Fiction",
+      "title": "Closed Door Walk",
+      "year": 1974,
+      "tag": "Prog"
+    },
+    {
+      "artist": "Slow Bloom",
+      "title": "Satellite Summer Fall",
+      "year": 1971,
+      "tag": "R&B"
+    },
+    {
+      "artist": "Desert Algebra",
+      "title": "Paper Planes Call",
+      "year": 1978,
+      "tag": "New wave"
+    },
+    {
+      "artist": "Ghost Census",
+      "title": "Slow Motion Chord",
+      "year": 1975,
+      "tag": "Synth-pop"
+    },
+    {
+      "artist": "Pacific Echo",
+      "title": "Warm Winter Bloom",
+      "year": 1972,
+      "tag": "Hip-hop"
+    },
+    {
+      "artist": "Early Fiction",
+      "title": "Wide River Summer",
+      "year": 1979,
+      "tag": "Alt rock"
+    },
+    {
+      "artist": "Iron Bloom",
+      "title": "Quiet Thunder Fever",
+      "year": 1976,
+      "tag": "Grunge"
+    },
+    {
+      "artist": "Narrow Sea",
+      "title": "Crystal Static Circuit",
+      "year": 1973,
+      "tag": "Britpop"
+    },
+    {
+      "artist": "Marble Sky",
+      "title": "Fast Fiction Echo",
+      "year": 1970,
+      "tag": "Indie"
+    },
+    {
+      "artist": "Slow Bloom",
+      "title": "Bright Noise Line",
+      "year": 1977,
+      "tag": "EDM"
+    },
+    {
+      "artist": "Nickel Parade",
+      "title": "Narrow Bridge Sea",
+      "year": 1974,
+      "tag": "Dance"
+    },
+    {
+      "artist": "Ghost Census",
+      "title": "Golden Hour Walk",
+      "year": 1971,
+      "tag": "Trap"
+    },
+    {
+      "artist": "Midnight Bloom",
+      "title": "Midnight Census Fall",
+      "year": 1978,
+      "tag": "K-pop"
+    },
+    {
+      "artist": "Early Fiction",
+      "title": "Low Tide Call",
+      "year": 1975,
+      "tag": "Latin pop"
+    }
+  ],
+  "1980s": [
+    {
+      "artist": "Velvet Circuit",
+      "title": "Chrome Hymnal Drift",
+      "year": 1980,
+      "tag": "Funk"
+    },
+    {
+      "artist": "Dim Stars",
+      "title": "Hard Rain Static",
+      "year": 1987,
+      "tag": "Disco"
+    },
+    {
+      "artist": "Glass Fiction",
+      "title": "Cold Summer Winter",
+      "year": 1984,
+      "tag": "Pop"
+    },
+    {
+      "artist": "Closed Circuit",
+      "title": "Closed Door Hymnal",
+      "year": 1981,
+      "tag": "Punk"
+    },
+    {
+      "artist": "Black Atlas",
+      "title": "Satellite Summer Bloom",
+      "year": 1988,
+      "tag": "Reggae"
+    },
+    {
+      "artist": "Low Orbit Choir",
+      "title": "Paper Planes Signal",
+      "year": 1985,
+      "tag": "Soft rock"
+    },
+    {
+      "artist": "Neon Census",
+      "title": "Slow Motion Sky",
+      "year": 1982,
+      "tag": "Glam"
+    },
+    {
+      "artist": "Soft Alarm",
+      "title": "Warm Winter Run",
+      "year": 1989,
+      "tag": "Prog"
+    },
+    {
+      "artist": "Solar Drift",
+      "title": "Wide River Ride",
+      "year": 1986,
+      "tag": "R&B"
+    },
+    {
+      "artist": "Dim Stars",
+      "title": "Quiet Thunder Rise",
+      "year": 1983,
+      "tag": "New wave"
+    },
+    {
+      "artist": "Urban Saints",
+      "title": "Crystal Static Wave",
+      "year": 1980,
+      "tag": "Synth-pop"
+    },
+    {
+      "artist": "Closed Circuit",
+      "title": "Fast Fiction Drift",
+      "year": 1987,
+      "tag": "Hip-hop"
+    },
+    {
+      "artist": "Copper Wire",
+      "title": "Bright Noise Static",
+      "year": 1984,
+      "tag": "Alt rock"
+    },
+    {
+      "artist": "Low Orbit Choir",
+      "title": "Narrow Bridge Winter",
+      "year": 1981,
+      "tag": "Grunge"
+    },
+    {
+      "artist": "Crimson Line",
+      "title": "Golden Hour Hymnal",
+      "year": 1988,
+      "tag": "Britpop"
+    },
+    {
+      "artist": "Soft Alarm",
+      "title": "Midnight Census Bloom",
+      "year": 1985,
+      "tag": "Indie"
+    },
+    {
+      "artist": "Quartz Hotel",
+      "title": "Low Tide Signal",
+      "year": 1982,
+      "tag": "EDM"
+    },
+    {
+      "artist": "Dim Stars",
+      "title": "Dark Signal Sky",
+      "year": 1989,
+      "tag": "Dance"
+    },
+    {
+      "artist": "Silent Runners",
+      "title": "Neon Echoes Run",
+      "year": 1986,
+      "tag": "Trap"
+    },
+    {
+      "artist": "Closed Circuit",
+      "title": "Velvet Alarm Ride",
+      "year": 1983,
+      "tag": "K-pop"
+    },
+    {
+      "artist": "Silver Static",
+      "title": "Soft Circuit Rise",
+      "year": 1980,
+      "tag": "Latin pop"
+    },
+    {
+      "artist": "Low Orbit Choir",
+      "title": "High Water Wave",
+      "year": 1987,
+      "tag": "Country"
+    }
+  ],
+  "1990s": [
+    {
+      "artist": "Paper Moons",
+      "title": "Paper Planes Bloom",
+      "year": 1991,
+      "tag": "Disco"
+    },
+    {
+      "artist": "Halo Runners",
+      "title": "Slow Motion Summer",
+      "year": 1998,
+      "tag": "Pop"
+    },
+    {
+      "artist": "Golden Haze",
+      "title": "Warm Winter Fever",
+      "year": 1995,
+      "tag": "Punk"
+    },
+    {
+      "artist": "Mono Bloom",
+      "title": "Wide River Circuit",
+      "year": 1992,
+      "tag": "Reggae"
+    },
+    {
+      "artist": "Crystal Choir",
+      "title": "Quiet Thunder Echo",
+      "year": 1999,
+      "tag": "Soft rock"
+    },
+    {
+      "artist": "Major Arc",
+      "title": "Crystal Static Line",
+      "year": 1996,
+      "tag": "Glam"
+    },
+    {
+      "artist": "Wild Fiction",
+      "title": "Fast Fiction Sea",
+      "year": 1993,
+      "tag": "Prog"
+    },
+    {
+      "artist": "Single File",
+      "title": "Bright Noise Walk",
+      "year": 1990,
+      "tag": "R&B"
+    },
+    {
+      "artist": "Desert Algebra",
+      "title": "Narrow Bridge Fall",
+      "year": 1997,
+      "tag": "New wave"
+    },
+    {
+      "artist": "Halo Runners",
+      "title": "Golden Hour Call",
+      "year": 1994,
+      "tag": "Synth-pop"
+    },
+    {
+      "artist": "Pacific Echo",
+      "title": "Midnight Census Chord",
+      "year": 1991,
+      "tag": "Hip-hop"
+    },
+    {
+      "artist": "Mono Bloom",
+      "title": "Low Tide Bloom",
+      "year": 1998,
+      "tag": "Alt rock"
+    },
+    {
+      "artist": "Iron Bloom",
+      "title": "Dark Signal Summer",
+      "year": 1995,
+      "tag": "Grunge"
+    },
+    {
+      "artist": "Major Arc",
+      "title": "Neon Echoes Fever",
+      "year": 1992,
+      "tag": "Britpop"
+    },
+    {
+      "artist": "Marble Sky",
+      "title": "Velvet Alarm Circuit",
+      "year": 1999,
+      "tag": "Indie"
+    },
+    {
+      "artist": "Single File",
+      "title": "Soft Circuit Echo",
+      "year": 1996,
+      "tag": "EDM"
+    },
+    {
+      "artist": "Nickel Parade",
+      "title": "High Water Line",
+      "year": 1993,
+      "tag": "Dance"
+    },
+    {
+      "artist": "Halo Runners",
+      "title": "Open Window Sea",
+      "year": 1990,
+      "tag": "Trap"
+    },
+    {
+      "artist": "Midnight Bloom",
+      "title": "Basement Bloom Walk",
+      "year": 1997,
+      "tag": "K-pop"
+    },
+    {
+      "artist": "Mono Bloom",
+      "title": "Chrome Hymnal Fall",
+      "year": 1994,
+      "tag": "Latin pop"
+    },
+    {
+      "artist": "Blue Harbor",
+      "title": "Hard Rain Call",
+      "year": 1991,
+      "tag": "Country"
+    },
+    {
+      "artist": "Major Arc",
+      "title": "Cold Summer Chord",
+      "year": 1998,
+      "tag": "Folk"
+    }
+  ],
+  "2000s": [
+    {
+      "artist": "Glass Fiction",
+      "title": "Crystal Static Static",
+      "year": 2002,
+      "tag": "Pop"
+    },
+    {
+      "artist": "Ghost Census",
+      "title": "Fast Fiction Winter",
+      "year": 2009,
+      "tag": "Punk"
+    },
+    {
+      "artist": "Black Atlas",
+      "title": "Bright Noise Hymnal",
+      "year": 2006,
+      "tag": "Reggae"
+    },
+    {
+      "artist": "Early Fiction",
+      "title": "Narrow Bridge Bloom",
+      "year": 2003,
+      "tag": "Soft rock"
+    },
+    {
+      "artist": "Neon Census",
+      "title": "Golden Hour Signal",
+      "year": 2000,
+      "tag": "Glam"
+    },
+    {
+      "artist": "Narrow Sea",
+      "title": "Midnight Census Sky",
+      "year": 2007,
+      "tag": "Prog"
+    },
+    {
+      "artist": "Solar Drift",
+      "title": "Low Tide Run",
+      "year": 2004,
+      "tag": "R&B"
+    },
+    {
+      "artist": "Slow Bloom",
+      "title": "Dark Signal Ride",
+      "year": 2001,
+      "tag": "New wave"
+    },
+    {
+      "artist": "Urban Saints",
+      "title": "Neon Echoes Rise",
+      "year": 2008,
+      "tag": "Synth-pop"
+    },
+    {
+      "artist": "Ghost Census",
+      "title": "Velvet Alarm Wave",
+      "year": 2005,
+      "tag": "Hip-hop"
+    },
+    {
+      "artist": "Copper Wire",
+      "title": "Soft Circuit Drift",
+      "year": 2002,
+      "tag": "Alt rock"
+    },
+    {
+      "artist": "Early Fiction",
+      "title": "High Water Static",
+      "year": 2009,
+      "tag": "Grunge"
+    },
+    {
+      "artist": "Crimson Line",
+      "title": "Open Window Winter",
+      "year": 2006,
+      "tag": "Britpop"
+    },
+    {
+      "artist": "Narrow Sea",
+      "title": "Basement Bloom Hymnal",
+      "year": 2003,
+      "tag": "Indie"
+    },
+    {
+      "artist": "Quartz Hotel",
+      "title": "Chrome Hymnal Bloom",
+      "year": 2000,
+      "tag": "EDM"
+    },
+    {
+      "artist": "Slow Bloom",
+      "title": "Hard Rain Signal",
+      "year": 2007,
+      "tag": "Dance"
+    },
+    {
+      "artist": "Silent Runners",
+      "title": "Cold Summer Sky",
+      "year": 2004,
+      "tag": "Trap"
+    },
+    {
+      "artist": "Ghost Census",
+      "title": "Closed Door Run",
+      "year": 2001,
+      "tag": "K-pop"
+    },
+    {
+      "artist": "Silver Static",
+      "title": "Satellite Summer Ride",
+      "year": 2008,
+      "tag": "Latin pop"
+    },
+    {
+      "artist": "Early Fiction",
+      "title": "Paper Planes Rise",
+      "year": 2005,
+      "tag": "Country"
+    },
+    {
+      "artist": "Electric Youth",
+      "title": "Slow Motion Wave",
+      "year": 2002,
+      "tag": "Folk"
+    },
+    {
+      "artist": "Narrow Sea",
+      "title": "Warm Winter Drift",
+      "year": 2009,
+      "tag": "Jazz"
+    }
+  ],
+  "2010s": [
+    {
+      "artist": "Golden Haze",
+      "title": "Midnight Census Summer",
+      "year": 2013,
+      "tag": "Punk"
+    },
+    {
+      "artist": "Closed Circuit",
+      "title": "Low Tide Fever",
+      "year": 2010,
+      "tag": "Reggae"
+    },
+    {
+      "artist": "Crystal Choir",
+      "title": "Dark Signal Circuit",
+      "year": 2017,
+      "tag": "Soft rock"
+    },
+    {
+      "artist": "Low Orbit Choir",
+      "title": "Neon Echoes Echo",
+      "year": 2014,
+      "tag": "Glam"
+    },
+    {
+      "artist": "Wild Fiction",
+      "title": "Velvet Alarm Line",
+      "year": 2011,
+      "tag": "Prog"
+    },
+    {
+      "artist": "Soft Alarm",
+      "title": "Soft Circuit Sea",
+      "year": 2018,
+      "tag": "R&B"
+    },
+    {
+      "artist": "Desert Algebra",
+      "title": "High Water Walk",
+      "year": 2015,
+      "tag": "New wave"
+    },
+    {
+      "artist": "Dim Stars",
+      "title": "Open Window Fall",
+      "year": 2012,
+      "tag": "Synth-pop"
+    },
+    {
+      "artist": "Pacific Echo",
+      "title": "Basement Bloom Call",
+      "year": 2019,
+      "tag": "Hip-hop"
+    },
+    {
+      "artist": "Closed Circuit",
+      "title": "Chrome Hymnal Chord",
+      "year": 2016,
+      "tag": "Alt rock"
+    },
+    {
+      "artist": "Iron Bloom",
+      "title": "Hard Rain Bloom",
+      "year": 2013,
+      "tag": "Grunge"
+    },
+    {
+      "artist": "Low Orbit Choir",
+      "title": "Cold Summer Summer",
+      "year": 2010,
+      "tag": "Britpop"
+    },
+    {
+      "artist": "Marble Sky",
+      "title": "Closed Door Fever",
+      "year": 2017,
+      "tag": "Indie"
+    },
+    {
+      "artist": "Soft Alarm",
+      "title": "Satellite Summer Circuit",
+      "year": 2014,
+      "tag": "EDM"
+    },
+    {
+      "artist": "Nickel Parade",
+      "title": "Paper Planes Echo",
+      "year": 2011,
+      "tag": "Dance"
+    },
+    {
+      "artist": "Dim Stars",
+      "title": "Slow Motion Line",
+      "year": 2018,
+      "tag": "Trap"
+    },
+    {
+      "artist": "Midnight Bloom",
+      "title": "Warm Winter Sea",
+      "year": 2015,
+      "tag": "K-pop"
+    },
+    {
+      "artist": "Closed Circuit",
+      "title": "Wide River Walk",
+      "year": 2012,
+      "tag": "Latin pop"
+    },
+    {
+      "artist": "Blue Harbor",
+      "title": "Quiet Thunder Fall",
+      "year": 2019,
+      "tag": "Country"
+    },
+    {
+      "artist": "Low Orbit Choir",
+      "title": "Crystal Static Call",
+      "year": 2016,
+      "tag": "Folk"
+    },
+    {
+      "artist": "Northern Lights",
+      "title": "Fast Fiction Chord",
+      "year": 2013,
+      "tag": "Jazz"
+    },
+    {
+      "artist": "Soft Alarm",
+      "title": "Bright Noise Bloom",
+      "year": 2010,
+      "tag": "Blues"
+    }
+  ],
+  "2020s": [
+    {
+      "artist": "Black Atlas",
+      "title": "Soft Circuit Winter",
+      "year": 2024,
+      "tag": "Reggae"
+    },
+    {
+      "artist": "Mono Bloom",
+      "title": "High Water Hymnal",
+      "year": 2021,
+      "tag": "Soft rock"
+    },
+    {
+      "artist": "Neon Census",
+      "title": "Open Window Bloom",
+      "year": 2028,
+      "tag": "Glam"
+    },
+    {
+      "artist": "Major Arc",
+      "title": "Basement Bloom Signal",
+      "year": 2025,
+      "tag": "Prog"
+    },
+    {
+      "artist": "Solar Drift",
+      "title": "Chrome Hymnal Sky",
+      "year": 2022,
+      "tag": "R&B"
+    },
+    {
+      "artist": "Single File",
+      "title": "Hard Rain Run",
+      "year": 2029,
+      "tag": "New wave"
+    },
+    {
+      "artist": "Urban Saints",
+      "title": "Cold Summer Ride",
+      "year": 2026,
+      "tag": "Synth-pop"
+    },
+    {
+      "artist": "Halo Runners",
+      "title": "Closed Door Rise",
+      "year": 2023,
+      "tag": "Hip-hop"
+    },
+    {
+      "artist": "Copper Wire",
+      "title": "Satellite Summer Wave",
+      "year": 2020,
+      "tag": "Alt rock"
+    },
+    {
+      "artist": "Mono Bloom",
+      "title": "Paper Planes Drift",
+      "year": 2027,
+      "tag": "Grunge"
+    },
+    {
+      "artist": "Crimson Line",
+      "title": "Slow Motion Static",
+      "year": 2024,
+      "tag": "Britpop"
+    },
+    {
+      "artist": "Major Arc",
+      "title": "Warm Winter Winter",
+      "year": 2021,
+      "tag": "Indie"
+    },
+    {
+      "artist": "Quartz Hotel",
+      "title": "Wide River Hymnal",
+      "year": 2028,
+      "tag": "EDM"
+    },
+    {
+      "artist": "Single File",
+      "title": "Quiet Thunder Bloom",
+      "year": 2025,
+      "tag": "Dance"
+    },
+    {
+      "artist": "Silent Runners",
+      "title": "Crystal Static Signal",
+      "year": 2022,
+      "tag": "Trap"
+    },
+    {
+      "artist": "Halo Runners",
+      "title": "Fast Fiction Sky",
+      "year": 2029,
+      "tag": "K-pop"
+    },
+    {
+      "artist": "Silver Static",
+      "title": "Bright Noise Run",
+      "year": 2026,
+      "tag": "Latin pop"
+    },
+    {
+      "artist": "Mono Bloom",
+      "title": "Narrow Bridge Ride",
+      "year": 2023,
+      "tag": "Country"
+    },
+    {
+      "artist": "Electric Youth",
+      "title": "Golden Hour Rise",
+      "year": 2020,
+      "tag": "Folk"
+    },
+    {
+      "artist": "Major Arc",
+      "title": "Midnight Census Wave",
+      "year": 2027,
+      "tag": "Jazz"
+    },
+    {
+      "artist": "Velvet Circuit",
+      "title": "Low Tide Drift",
+      "year": 2024,
+      "tag": "Blues"
+    },
+    {
+      "artist": "Single File",
+      "title": "Dark Signal Static",
+      "year": 2021,
+      "tag": "Metal"
+    }
+  ]
+}
